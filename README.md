@@ -1,6 +1,6 @@
-# A.M.Pedahzur
+# Research with AI
 
-Academic website for Prof. Ami Pedahzur.
+[Research with AI](https://pedahzur.github.io/) presents research methods, essays and the Living Field Guide. Edit the guide manuscript in [From Question to Evidence](https://github.com/pedahzur/from-question-to-evidence) and publish its generated output here.
 
 ## Deployment
 
