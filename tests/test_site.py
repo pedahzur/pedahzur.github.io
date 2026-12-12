@@ -1334,8 +1334,8 @@ class SiteContractTests(unittest.TestCase):
         self.assertNotIn("Historical Entity Tracker", homepage)
 
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
-        self.assertIn(
-            "https://pedahzur.github.io/field-guide/",
+        self.assertNotIn(
+            "field-guide/",
             sitemap,
         )
 
@@ -1883,7 +1883,7 @@ process.stdout.write(JSON.stringify([
         self.assertIn('id="current-work"', homepage)
         self.assertEqual(3, homepage.count('class="current-work-card"'))
         for destination in (
-            "field-guide/",
+            "principles/",
             "blog/from-one-report-to-two-histories/",
             "https://doi.org/10.1080/1057610X.2025.2528333",
         ):

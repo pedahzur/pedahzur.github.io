@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SECTIONS = ["The problem", "The principle", "The workflow", "Where it fails", "A case", "Adapt it"]
-NAV = ["Challenges", "Start here", "Principles", "Field guide", "Essays", "About"]
+NAV = ["Challenges", "Start here", "Principles", "Essays", "About"]
 HUB_PAGES = [ROOT / "index.html", ROOT / "start-here" / "index.html", ROOT / "principles" / "index.html",
              *sorted((ROOT / "challenges").glob("*/index.html"))]
 FORBIDDEN = ["sk-ant-", "/Users/", "Second-Brain", "lorem ipsum", "TODO", "—"]
